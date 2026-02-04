@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>URL Shortener</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f3f4f6;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      max-width: 500px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    input {
+      width: 95%;
+      padding: 10px;
+      margin-top: 10px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      width: 100%;
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>🔗 URL Shortener</h2>
+
+    <form action="/shorten" method="POST">
+      <input
+        type="url"
+        name="longUrl"
+        placeholder="Enter long URL"
+        required
+      />
+      <button type="submit">Shorten URL</button>
+    </form>
+  </div>
+
+</body>
+</html>
